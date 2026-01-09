@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataforma Académica CECyTEM 2026</title>
+    <style>
+        :root {
+            --bg-black: #050505;
+            --card-gray: #111111;
+            --neon-blue: #00d2ff;
+            --neon-purple: #9d50bb;
+            --neon-green: #39ff14;
+            --neon-red: #ff003c;
+            --text-silver: #c0c0c0;
+        }
+
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--bg-black);
+            color: white;
+        }
+
+        .navbar {
+            background: rgba(0, 0, 0, 0.95);
+            padding: 20px;
+            position: fixed;
+            top: 0; width: 100%;
+            display: flex;
+            justify-content: center;
+            z-index: 2000;
+            border-bottom: 1px solid #333;
+            backdrop-filter: blur(10px);
+            box-sizing: border-box;
+        }
+
+        .nav-links a {
+            color: white; text-decoration: none; padding: 12px 20px; margin: 0 10px;
+            border: 1px solid #444; border-radius: 10px; transition: 0.3s; font-size: 1rem;
+            font-weight: bold;
+        }
+        .nav-links a:hover { border-color: var(--neon-blue); box-shadow: 0 0 15px var(--neon-blue); }
+
+        .hero-section {
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            border-bottom: 2px solid #222;
+        }
+        #bienvenida { background: radial-gradient(circle, #1a1a1a 0%, #050505 100%); }
+        #registro-datos { background: #000; padding: 100px 20px; height: auto; }
+
+        .hero-section h1 { font-size: clamp(3rem, 10vw, 6rem); color: var(--neon-blue); text-shadow: 0 0 30px var(--neon-blue); margin: 0; }
+
+        .btn-giant {
+            padding: 30px 80px;
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: var(--neon-purple);
+            background: transparent;
+            border: 4px solid var(--neon-purple);
+            border-radius: 60px;
+            cursor: pointer;
+            text-decoration: none;
+            text-transform: uppercase;
+            transition: 0.4s;
+            margin-top: 40px;
+            display: inline-block;
+        }
+        .btn-giant:hover { background: var(--neon-purple); color: white; box-shadow: 0 0 50px var(--neon-purple); transform: scale(1.05); }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 100px 20px; }
+        .card {
+            background: var(--card-gray);
+            padding: 50px;
+            border-radius: 30px;
+            margin-bottom: 100px;
+            border: 1px solid #222;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.9);
+        }
+        .card-title { color: var(--neon-blue); font-size: 2.5rem; margin-bottom: 30px; border-left: 10px solid var(--neon-blue); padding-left: 20px; }
+        .text-silver { font-size: 1.2rem; line-height: 1.8; color: var(--text-silver); text-align: justify; }
+
+        .media-group { margin: 40px 0; background: #000; border-radius: 20px; overflow: hidden; border: 1px solid #333; }
+        .media-label { background: #1a1a1a; padding: 15px; font-size: 1rem; color: var(--neon-blue); text-align: center; font-weight: bold; }
+        
+        /* Estilos para video MP4 nativo */
+        video { width: 100%; height: auto; display: block; }
+        iframe { width: 100%; height: 600px; border: none; }
+
+        .q-card { background: #181818; padding: 35px; border-radius: 20px; margin-bottom: 30px; border-left: 8px solid var(--neon-purple); }
+        .opt-btn {
+            display: block; width: 100%; padding: 22px; margin: 15px 0;
+            background: #222; border: 1px solid #444; color: white;
+            text-align: left; border-radius: 15px; cursor: pointer; transition: 0.3s;
+            font-size: 1.2rem; font-weight: bold;
+        }
+        .opt-btn:hover { border-color: var(--neon-green); box-shadow: 0 0 25px var(--neon-green); }
+
+        .back-home { display: block; text-align: right; color: var(--neon-blue); text-decoration: none; margin-top: 30px; font-weight: bold; font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="#bienvenida">INICIO</a>
+            <a href="#matematicas">MATEMÁTICAS</a>
+            <a href="#digital">DIGITAL</a>
+            <a href="#humanidades">HUMANIDADES</a>
+            <a href="#creativo">VIDEO CREATIVO</a>
+            <a href="#rce">R.C.E</a>
+            <a href="#registro-datos">REGISTRO</a>
+          
+
+        </div>
+    </nav>
+
+    <section class="hero-section" id="bienvenida">
+        <h1>CECyTEM CUAUTITLAN</h1>
+        <p style="font-size: 1.8rem; color: var(--text-silver);">1ER SEMESTRE | PROYECTO 2026</p>
+        <a href="#matematicas" class="btn-giant">ENTRAR A LA MATRIZ</a>
+    </section>
+
+    <div class="container">
+        <!-- MATEMÁTICAS I -->
+        <section class="card" id="matematicas">
+            <h2 class="card-title">MATEMÁTICAS I</h2>
+            <p class="text-silver">El curso de Matemáticas I en este ciclo escolar 2026 se enfoca en el fortalecimiento del pensamiento algebraico. A través de la comprensión de variables, constantes y la resolución de ecuaciones lineales, los estudiantes desarrollan la capacidad de modelar situaciones del entorno real.</p>
+            <div class="media-group">
+                <div class="media-label">(PDF)</div>
+                <iframe src="g.pdf"></iframe>
+            </div>
+            <center><a href="es.educaplay.com" target="_blank" class="btn-giant">EDUCAPLAY</a></center>
+            <a href="#bienvenida" class="back-home">↑ VOLVER AL INICIO</a>
+        </section>
+
+        <!-- CULTURA DIGITAL -->
+        <section class="card" id="digital">
+            <h2 class="card-title">CULTURA DIGITAL</h2>
+            <p class="text-silver">Conocimiento del hardware: el procesador actúa como el cerebro, la memoria RAM gestiona la actividad inmediata y el almacenamiento sólido resguarda la información permanente. Prevención de estafas mediante IA hoy en 2026.</p>
+            <div class="media-group">
+                <div class="media-label">VIDEO MP4</div>
+                <video controls>
+                    <source src="WhatsApp Video 2026-01-08 at 2.57.53 AM.mp4" type="video/mp4">
+                    Tu navegador no soporta el video.
+                </video>
+            </div>
+            <div class="media-group">
+                <div class="media-label"> (PDF)</div>
+                <iframe src="Documento A4 Portada Trabajo Proyecto Profesional Moderno Azul.pdf"></iframe>
+            </div>
+            <a href="#bienvenida" class="back-home">↑ VOLVER AL INICIO</a>
+        </section>
+
+        <!-- HUMANIDADES -->
+        <section class="card" id="humanidades">
+            <h2 class="card-title">HUMANIDADES</h2>
+            <p class="text-silver">Thomas Hobbes (1588-1679). El miedo al estado de naturaleza como motor del contrato social y la creación del Estado Absoluto para garantizar la paz social.</p>
+            <div class="media-group">
+                <div class="media-label">VIDEO </div>
+                <video controls>
+                    <source src="WhatsApp Video 2026-01-08 at 12.22.00 AM.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="media-group">
+                <div class="media-label">(PDF)</div>
+                <iframe src="Diseño sin título (4).pdf"></iframe>
+            </div>
+            <div id="quiz-box"></div>
+            <a href="#bienvenida" class="back-home">↑ VOLVER AL INICIO</a>
+        </section>
+
+        <!-- VIDEO CREATIVO -->
+        <section class="card" id="creativo" style="text-align: center;">
+            <h2 class="card-title" style="text-align: left;">VIDEO CREATIVO</h2>
+            <p class="text-silver" style="text-align: left;">Acceso directo al contenido audiovisual creativo del semestre.</p>
+            <a href="https://vt.tiktok.com/ZS5XAMag9/" target="_blank" class="btn-giant">VER VIDEO CREATIVO</a>
+            <a href="#bienvenida" class="back-home">↑ VOLVER AL INICIO</a>
+        </section>
+
+        <!-- R.C.E -->
+        <section class="card" id="rce">
+            <h2 class="card-title">RECURSOS SOCIOEMOCIONALES (R.C.E)</h2>
+            <p class="text-silver">El juramento socrático destaca la integridad y el pensamiento crítico, priorizando el desarrollo moral y humano del alumno sobre la simple transmisión de datos El "Juramento de Sócrates" es en realidad el Juramento Hipocrático, un texto fundamental de la ética médica atribuido a Hipócrates, padre de la medicina, que establece principios como no hacer daño, guardar secreto profesional, aplicar tratamientos beneficiosos y mantener la pureza en la práctica médica, siendo un símbolo duradero de la moralidad profesional, aunque con versiones que han evolucionado a lo largo de la historia para adaptarse a los tiempos modernos. </p>
+            <div class="media-group">
+                <div class="media-label"></div>
+                <video controls>
+                    <source src="WhatsApp Video 2026-01-08 at 3.14.10 AM.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="media-group">
+                <div class="media-label">(PDF)</div>
+                <iframe src="c:\Users\LENOVO YOGA\Downloads\Diseño sin título_20241122_224817_0000.pdf.pdf"></iframe>
+            </div>
+            <a href="#bienvenida" class="back-home">↑ VOLVER AL INICIO</a>
+        </section>
+    </div>
+
+    <!-- REGISTRO -->
+    <section class="hero-section" id="registro-datos">
+        <div style="width: 100%; max-width: 800px; padding: 50px; background: rgba(255,255,255,0.03); border-radius: 30px; border: 1px solid #222; margin: 0 auto; text-align: left;">
+            <h2 style="color:var(--neon-blue); font-size: 3rem; margin-bottom:40px; text-align: center;">REGISTRO 2026</h2>
+            <form id="formMatriz">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 25px;">
+                    <div style="grid-column: span 2;"><label>NOMBRE COMPLETO:</label><input type="text" style="width:100%; padding:18px; background:#111; border:2px solid #333; color:white; border-radius:12px;" required></div>
+                    <div><label>EDAD:</label><input type="number" style="width:100%; padding:18px; background:#111; border:2px solid #333; color:white; border-radius:12px;" required></div>
+                    <div><label>TURNO:</label><select style="width:100%; padding:18px; background:#111; border:2px solid #333; color:white; border-radius:12px;"><option>MATUTINO</option><option>VESPERTINO</option></select></div>
+                    <div><label>SEMESTRE:</label><select id="sems" style="width:100%; padding:18px; background:#111; border:2px solid #333; color:white; border-radius:12px;"></select></div>
+                  
+                    <div><label>ROL:</label><select style="width:100%; padding:18px; background:#111; border:2px solid #333; color:white; border-radius:12px;"><option>ALUMNO</option><option>MAESTRO</option></select></div>
+                  
+                </div>
+                
+                <center><button type="submit" class="btn-giant">GUARDAR REGISTRO</button></center>
+            </form>
+            <a href="#bienvenida" class="back-home">↑ VOLVER AL INICIO</a>
+        </div>
+    </section>
+
+    <script>
+        const questions = [
+            { q: "¿Cuál es la obra más famosa de Thomas Hobbes?", a: ["El Príncipe", "El Contrato Social", "Leviatán", "La República"], c: 2 },
+            { q: "¿Cómo describe Hobbes el estado de naturaleza?", a: ["Paz", "Guerra de todos contra todos", "Democracia"], c: 1 },
+            { q: "¿Qué frase resume su visión del hombre?", a: ["Hombre libre", "El hombre es un lobo para el hombre", "Pienso luego existo"], c: 1 },
+            { q: "¿Cuál es el objetivo del Estado para Hobbes?", a: ["Riqueza", "Seguridad y paz", "Religión"], c: 1 },
+            { q: "¿Qué tipo de gobierno defendía Hobbes?", a: ["Monarquía Absoluta", "Democracia", "Anarquía"], c: 0 },
+            { q: "¿En qué año se publicó el Leviatán?", a: ["1789", "1500", "1651", "1900"], c: 2 },
+            { q: "¿Qué es el 'Contrato Social'?", a: ["Acuerdo comercial", "Guerra", "Ceder derechos por seguridad"], c: 2 },
+            { q: "¿Cómo considera la naturaleza humana?", a: ["Egoísta", "Altruista", "Inexistente"], c: 0 },
+            { q: "¿Qué poder debe tener el soberano?", a: ["Limitado", "Indivisible y absoluto", "Temporal"], c: 1 },
+            { q: "¿Pasión que impulsa a la paz?", a: ["Amor", "Avaricia", "Temor a la muerte"], c: 2 },
+            { q: "¿Dónde nació Hobbes?", a: ["Francia", "Alemania", "Inglaterra"], c: 2 },
+            { q: "¿A qué corriente pertenece?", a: ["Existencialismo", "Materialismo / Contractualismo", "Idealismo"], c: 1 },
+            { q: "¿Qué representa el Leviatán?", a: ["El Estado", "Un demonio", "Un ciudadano"], c: 0 },
+            { q: "¿Cuál es la primera ley de naturaleza?", a: ["Hacer guerra", "Buscar la paz", "Oro"], c: 1 },
+            { q: "¿Si el soberano no da seguridad?", a: ["El contrato se rompe", "Nada", "Se reza"], c: 0 },
+            { q: "¿Creía en la división de poderes?", a: ["Sí", "No", "Solo judicial"], c: 1 },
+            { q: "¿Opinión sobre la Iglesia?", a: ["Superior", "Subordinada al Estado", "Independiente"], c: 1 },
+            { q: "¿Cómo define la libertad?", a: ["Ausencia de impedimentos", "Hacer todo", "Votar"], c: 0 },
+            { q: "¿En qué siglo vivió?", a: ["XV", "XVII", "XIX"], c: 1 },
+            { q: "¿Qué impulsa al hombre a buscar poder?", a: ["Bondad", "Destino", "Deseo insaciable"], c: 2 }
+        ];
+
+        function start() {
+            const quiz = document.getElementById('quiz-box');
+            const sems = document.getElementById('sems');
+            for(let i=1; i<=6; i++) sems.innerHTML += `<option>${i}º SEMESTRE</option>`;
+            
+            questions.forEach((item, idx) => {
+                const div = document.createElement('div');
+                div.className = 'q-card';
+                div.innerHTML = `<p style="font-size:1.4rem; color:var(--neon-blue); margin-bottom:15px;"><strong>${idx+1}. ${item.q}</strong></p>`;
+                item.a.forEach((opt, oIdx) => {
+                    const btn = document.createElement('button');
+                    btn.className = 'opt-btn';
+                    btn.innerText = opt;
+                    btn.onclick = () => {
+                        btn.style.borderColor = oIdx === item.c ? 'var(--neon-green)' : 'var(--neon-red)';
+                    };
+                    div.appendChild(btn);
+                });
+                quiz.appendChild(div);
+            });
+        }
+        window.onload = start;
+    </script>
+</body>
+</html>
